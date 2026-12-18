@@ -60,13 +60,7 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-16" value="永磁同步电机" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="742" y="669" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-17" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="687" y="679" as="sourcePoint" />
-            <mxPoint x="737" y="629" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-18" value="" style="curved=1;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-18" value="" style="curved=1;endArrow=none;html=1;rounded=0;endFill=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="599" y="711" as="sourcePoint" />
             <mxPoint x="649" y="661" as="targetPoint" />
