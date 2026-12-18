@@ -152,7 +152,7 @@
             <mxPoint x="370" y="857" as="sourcePoint" />
             <mxPoint x="390" y="829" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="390" y="824" />
+              <mxPoint x="392" y="826" />
             </Array>
           </mxGeometry>
         </mxCell>
