@@ -150,7 +150,7 @@
             <mxPoint x="420" y="807" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-43" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-43" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="584" y="857" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
