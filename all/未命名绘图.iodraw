@@ -108,9 +108,9 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-27" value="双向DC/DC电路" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="702" y="784" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-28" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeWidth=4;" edge="1" parent="1">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-28" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="bQiTnPzl9SupALJndQ-Z-15">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="485" y="786" as="sourcePoint" />
+            <mxPoint x="576" y="770" as="sourcePoint" />
             <mxPoint x="611" y="786" as="targetPoint" />
           </mxGeometry>
         </mxCell>
