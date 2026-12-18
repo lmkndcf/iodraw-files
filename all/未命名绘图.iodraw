@@ -22,17 +22,19 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-3" value="上升\下降发电\电动" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="247" y="629" width="65" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-4" target="bQiTnPzl9SupALJndQ-Z-5">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="246" y="809" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-4" value="能量管理策略&lt;div&gt;方案一：阈值分频&lt;/div&gt;&lt;div&gt;方案二：MPC+RL调参&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="186" y="676" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-5" value="锂电池双向DC/DC电流环" style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="186" y="809" width="120" height="60" as="geometry" />
+          <mxGeometry x="186" y="815.5" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-7" value="锂电池期望电流" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="247" y="750" width="99" height="41" as="geometry" />
+          <mxGeometry x="247" y="747" width="99" height="41" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-8" target="bQiTnPzl9SupALJndQ-Z-4">
           <mxGeometry relative="1" as="geometry" />
