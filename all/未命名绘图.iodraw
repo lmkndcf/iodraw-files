@@ -16,8 +16,8 @@
             <mxPoint x="246" y="674" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-3" value="上升、下降" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="246" y="624" width="60" height="30" as="geometry" />
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-3" value="上升\下降发电\电动" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="246" y="624" width="65" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
