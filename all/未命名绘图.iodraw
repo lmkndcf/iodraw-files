@@ -43,6 +43,9 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-12" value="超级电容双向DC/DC电流环" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="366" y="809" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-13" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="182" y="896" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
