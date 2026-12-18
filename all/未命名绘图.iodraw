@@ -31,14 +31,11 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-7" value="电池设定功率、超级电容设定SOC" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="247" y="750" width="99" height="41" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-8" target="bQiTnPzl9SupALJndQ-Z-5">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-8" value="母线电压环" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="411" y="795" width="120" height="60" as="geometry" />
+          <mxGeometry x="411" y="676" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-10" value="总电流" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="346" y="799" width="60" height="30" as="geometry" />
+          <mxGeometry x="346" y="680" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
