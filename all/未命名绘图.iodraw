@@ -162,7 +162,7 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-45" value="储能装置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="580" y="990" width="101" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-46" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-46" value="开关器件占空比" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="383" y="824" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
