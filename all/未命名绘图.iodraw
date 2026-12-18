@@ -40,6 +40,9 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-10" value="总电流" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="328" y="681" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-12" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="366" y="809" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
