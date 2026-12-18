@@ -46,7 +46,7 @@
           <mxGeometry x="315" y="681" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-12" value="超级电容双向DC/DC电流环" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="365" y="902.5" width="120" height="60" as="geometry" />
+          <mxGeometry x="327" y="902.5" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-15" value="逆变桥" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="524" y="676" width="104" height="60" as="geometry" />
@@ -106,15 +106,6 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="576" y="792" as="sourcePoint" />
             <mxPoint x="611" y="786" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-30" value="" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="bQiTnPzl9SupALJndQ-Z-8">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="574" y="768" as="sourcePoint" />
-            <mxPoint x="428" y="742" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="431" y="768" />
-            </Array>
           </mxGeometry>
         </mxCell>
       </root>
