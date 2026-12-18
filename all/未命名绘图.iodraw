@@ -55,7 +55,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-15" value="逆变桥" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="603" y="676" width="120" height="60" as="geometry" />
+          <mxGeometry x="603" y="676" width="104" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
