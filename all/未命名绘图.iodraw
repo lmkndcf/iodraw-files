@@ -88,7 +88,10 @@
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="794" y="635" as="sourcePoint" />
             <mxPoint x="782" y="602" as="targetPoint" />
-            <Array as="points" />
+            <Array as="points">
+              <mxPoint x="777" y="636" />
+              <mxPoint x="786" y="609" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
