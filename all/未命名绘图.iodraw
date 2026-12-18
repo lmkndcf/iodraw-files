@@ -115,7 +115,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-29" value="母线电压环" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="524" y="772.5" width="103" height="52.5" as="geometry" />
+          <mxGeometry x="524" y="772.5" width="103" height="53.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
