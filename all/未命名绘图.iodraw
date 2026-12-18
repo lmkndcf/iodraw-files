@@ -22,7 +22,7 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-3" value="上升\下降发电\电动" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="247" y="629" width="65" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-4">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.229;entryY=-0.025;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="bQiTnPzl9SupALJndQ-Z-4" target="bQiTnPzl9SupALJndQ-Z-13">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="246" y="874" as="targetPoint" />
           </mxGeometry>
