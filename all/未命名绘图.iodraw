@@ -106,7 +106,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="bQiTnPzl9SupALJndQ-Z-27" value="双向DC/DC电路" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="524" y="787" width="120" height="60" as="geometry" />
+          <mxGeometry x="702" y="784" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
