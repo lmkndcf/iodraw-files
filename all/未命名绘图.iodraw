@@ -19,7 +19,7 @@
         <mxCell id="bQiTnPzl9SupALJndQ-Z-3" value="上升\下降发电\电动" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="247" y="629" width="65" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="bQiTnPzl9SupALJndQ-Z-4" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="bQiTnPzl9SupALJndQ-Z-4" value="能量管理策略&lt;div&gt;方案一：阈值分频&lt;/div&gt;&lt;div&gt;方案二：MPC+RL调参&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="186" y="676" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
